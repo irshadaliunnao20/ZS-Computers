@@ -1,0 +1,6 @@
+{
+  "name": "ZS Computers",
+  "description": "Companion mobile app for ZS Computers & ZS Mart in Prasad Kheda, Unnao. Live synced CSC digital services, e-commerce shop, order tracking, token queue, and role-based staff/rider management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

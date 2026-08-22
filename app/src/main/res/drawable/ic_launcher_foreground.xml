@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="18"
+        android:translateY="18">
+        <!-- Rounded Tech Shield / Card -->
+        <path
+            android:fillColor="#1E293B"
+            android:pathData="M36,6 C18,6 10,14 10,32 C10,50 18,66 36,66 C54,66 62,50 62,32 C62,14 54,6 36,6 Z" />
+
+        <!-- Gold Border Contour -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#F59E0B"
+            android:strokeWidth="2.5"
+            android:pathData="M36,6 C18,6 10,14 10,32 C10,50 18,66 36,66 C54,66 62,50 62,32 C62,14 54,6 36,6 Z" />
+
+        <!-- Golden Z Monogram -->
+        <path
+            android:fillColor="#FBBF24"
+            android:pathData="M18,22 L34,22 L34,26 L23,38 L34,38 L34,42 L18,42 L18,38 L29,26 L18,26 Z" />
+
+        <!-- Golden S Monogram -->
+        <path
+            android:fillColor="#F59E0B"
+            android:pathData="M40,26 C40,23.5 42,22 46,22 C50,22 52,23.5 52,26 L48,26 C48,24.8 47.2,24.2 46,24.2 C44.8,24.2 44,24.8 44,26 C44,27.2 45,27.8 47.5,28.5 C51,29.5 53,31 53,34 C53,37 50.5,39 46,39 C41.5,39 39.5,37 39.5,34 L43.5,34 C43.5,35.5 44.5,36.5 46,36.5 C47.5,36.5 48.5,35.5 48.5,34 C48.5,32.5 47.5,32 45,31.2 C42,30.2 40,28.8 40,26 Z" />
+
+        <!-- Dot / Computer Core Accent -->
+        <path
+            android:fillColor="#10B981"
+            android:pathData="M35,39 A2,2 0 1 1 39,39 A2,2 0 1 1 35,39" />
+
+        <!-- Modern Mini Laptop / Cart Base in Gold -->
+        <path
+            android:fillColor="#FDE68A"
+            android:pathData="M24,50 L48,50 C49.1,50 50,50.9 50,52 L22,52 C22,50.9 22.9,50 24,50 Z" />
+    </group>
+</vector>
